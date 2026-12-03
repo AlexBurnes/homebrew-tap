@@ -5,21 +5,21 @@
 class Buildfab < Formula
   desc "Go-based automation runner with DAG-based execution"
   homepage "https://github.com/AlexBurnes/buildfab"
-  version "0.33.1"
+  version "0.35.1"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/AlexBurnes/buildfab/releases/download/v0.33.1/buildfab_darwin_amd64.tar.gz"
-      sha256 "212866aebe5695cdf82e33b955e63e36f03229b2773b3a000f3c25d7e089ed1b"
+      url "https://github.com/AlexBurnes/buildfab/releases/download/v0.35.1/buildfab_darwin_amd64.tar.gz"
+      sha256 "e1ccfa8c148da0fc586a171da08c652fa6919d395a82f153c780e7ecdcdce696"
 
       def install
         bin.install "buildfab"
       end
     end
     on_arm do
-      url "https://github.com/AlexBurnes/buildfab/releases/download/v0.33.1/buildfab_darwin_arm64.tar.gz"
-      sha256 "36f534af7caa4da88d55f5aaab941e93a8c94d4192df6a70ba42095df4b64e78"
+      url "https://github.com/AlexBurnes/buildfab/releases/download/v0.35.1/buildfab_darwin_arm64.tar.gz"
+      sha256 "e341d65eac517fab23a9a733d61d7ba89863ce92070b535d58203f9296cfef4c"
 
       def install
         bin.install "buildfab"
@@ -30,8 +30,8 @@ class Buildfab < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/AlexBurnes/buildfab/releases/download/v0.33.1/buildfab_linux_amd64.tar.gz"
-        sha256 "36a1960ff209b7a4d66e3989cb648d89d10a3c37ad229a8332460f4fc2583262"
+        url "https://github.com/AlexBurnes/buildfab/releases/download/v0.35.1/buildfab_linux_amd64.tar.gz"
+        sha256 "540e8f76f19693fcf29f42fe09195c414e7610f48ceed0d02432acf9a0f1da90"
 
         def install
           bin.install "buildfab"
@@ -40,8 +40,8 @@ class Buildfab < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/AlexBurnes/buildfab/releases/download/v0.33.1/buildfab_linux_arm64.tar.gz"
-        sha256 "8cb33b5145021b27aa4b5cb14b124a438a55d52427c2fbef70f3e1502077f96c"
+        url "https://github.com/AlexBurnes/buildfab/releases/download/v0.35.1/buildfab_linux_arm64.tar.gz"
+        sha256 "8bd66d3aa271295c5848e2e08dafaf2c8c8d9e0b349808611d395356632d7197"
 
         def install
           bin.install "buildfab"
